@@ -1,0 +1,13 @@
+# Dataset (download link in README)
+data/
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Coursework documents
+*.docx
+*.pdf
+~$*
+CC6057NI_Workshop_*.ipynb
